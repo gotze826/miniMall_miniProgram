@@ -1,0 +1,234 @@
+<view class="flex-col page">
+  <view class="flex-col">
+    <view class="flex-row justify-between items-center section">
+      <image
+        class="image"
+        src="https://ide.code.fun/api/image?token=69e877e19a40b800117438b2&name=b3db752462c8fe04f93e2c01c8830797.png"
+      />
+      <text class="text">商品详情</text>
+      <view class="flex-row items-center">
+        <image
+          class="image_2"
+          src="https://ide.code.fun/api/image?token=69e877e19a40b800117438b2&name=03ecb1a8d3f4082b71e70a71050ba194.png"
+        />
+        <image
+          class="ml-16 image_3"
+          src="https://ide.code.fun/api/image?token=69e877e19a40b800117438b2&name=d25874d0ffc5a3a3bf7fa1665b028db6.png"
+        />
+      </view>
+    </view>
+    <view class="flex-col justify-start items-center relative section_2">
+      <image
+        class="shrink-0 image_4"
+        src="https://ide.code.fun/api/image?token=69e877e19a40b800117438b2&name=e4ee365c4dcca4d38be1f270b9bb6b85.png"
+      />
+      <view class="flex-col justify-start items-center text-wrapper pos"><text class="text_2">1/6</text></view>
+    </view>
+    <view class="flex-col section_3">
+      <view class="flex-row items-baseline">
+        <text class="text_4">¥</text>
+        <text class="text_3">899.00</text>
+        <text class="font text_5">¥1299.00</text>
+      </view>
+      <view class="flex-row group">
+        <view class="flex-col justify-start items-center text-wrapper_2">
+          <text class="font_2 text_6">新品上市</text>
+        </view>
+        <view class="ml-4 flex-col justify-start items-center text-wrapper_3">
+          <text class="font_2 text_7">限时8折</text>
+        </view>
+        <view class="ml-4 flex-col justify-start items-center text-wrapper_4">
+          <text class="font_2 text_8">包邮</text>
+        </view>
+      </view>
+      <text class="font_3 text_9">企业尊享系列 极简全能跑鞋 2024夏季轻盈透气款</text>
+      <view class="flex-col items-start group_2">
+        <text class="font">采用航空级织物面料，搭载高回弹氮气科技底，为</text>
+        <text class="font">长时间站立与行走提供卓越支撑力。</text>
+      </view>
+    </view>
+    <view class="flex-row justify-between items-center section_4">
+      <view class="flex-row items-center">
+        <text class="font_4 text_10">优惠</text>
+        <view class="flex-col justify-start shrink-0 text-wrapper_5 view">
+          <text class="font_5 text_11">满999减100</text>
+        </view>
+        <view class="flex-col justify-start shrink-0 text-wrapper_5 view_2">
+          <text class="font_5 text_11">满1999减300</text>
+        </view>
+      </view>
+      <image
+        class="image_5"
+        src="https://ide.code.fun/api/image?token=69e877e19a40b800117438b2&name=dbf48bbb1021ce6c3f26d1edbc43a085.png"
+      />
+    </view>
+    <view class="flex-col section_5">
+      <view class="flex-col">
+        <view class="flex-row justify-between self-stretch">
+          <text class="font_3 text_12">颜色</text>
+          <text class="font_3 text_13">已选：经典蓝</text>
+        </view>
+        <view class="flex-row equal-division mt-11">
+          <view class="flex-col equal-division-item section_6">
+            <view class="self-stretch section_9"></view>
+            <text class="self-center font_2 text_15 mt-7">经典蓝</text>
+          </view>
+          <view class="ml-8 flex-col equal-division-item equal-division-item_2">
+            <view class="self-stretch section_7"></view>
+            <text class="self-center font_6 text_14 mt-7">深邃黑</text>
+          </view>
+          <view class="ml-8 flex-col equal-division-item equal-division-item_2">
+            <view class="self-stretch section_8"></view>
+            <text class="self-center font_6 mt-7">象牙白</text>
+          </view>
+        </view>
+      </view>
+      <view class="mt-28 flex-col">
+        <view class="flex-row justify-between items-center">
+          <text class="font_3 text_17">尺码</text>
+          <view class="flex-row items-center">
+            <image
+              class="shrink-0 image_6"
+              src="https://ide.code.fun/api/image?token=69e877e19a40b800117438b2&name=c3d15d115262ca7cb33154a5ca597ed7.png"
+            />
+            <text class="font_4 text_16 ml-5">尺码说明</text>
+          </view>
+        </view>
+        <view class="flex-col mt-11">
+          <view class="flex-row">
+            <view class="flex-col justify-start items-center text-wrapper_6">
+              <text class="font_7 text_18">40</text>
+            </view>
+            <view class="ml-6 flex-col justify-start items-center text-wrapper_7">
+              <text class="font_8 text_19">41</text>
+            </view>
+            <view class="ml-6 flex-col justify-start items-center text-wrapper_6">
+              <text class="font_7 text_20">42</text>
+            </view>
+            <view class="ml-6 flex-col justify-start items-center text-wrapper_6 view_3">
+              <text class="font_7 text_21">43</text>
+            </view>
+          </view>
+          <view class="mt-8 flex-row">
+            <view class="flex-col justify-start items-center text-wrapper_8">
+              <text class="font_7 text_22">44</text>
+            </view>
+            <view class="flex-col justify-start items-center text-wrapper_9 ml-7">
+              <text class="font_7 text_23">45</text>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view class="flex-col section_10">
+      <view class="flex-row justify-between items-center">
+        <text class="font_3 text_24">宝贝评价 (12.4k+)</text>
+        <view class="flex-row items-center">
+          <text class="font_4 text_25">查看全部</text>
+          <image
+            class="shrink-0 image_7"
+            src="https://ide.code.fun/api/image?token=69e877e19a40b800117438b2&name=740187a8cb3a05ecb15d784e3e510277.png"
+          />
+        </view>
+      </view>
+      <view class="mt-26 flex-col">
+        <view class="flex-col section_11">
+          <view class="flex-row items-center">
+            <image
+              class="image_8"
+              src="https://ide.code.fun/api/image?token=69e877e19a40b800117438b2&name=fac6c719fcd5c6c694ddd119524e52ed.png"
+            />
+            <view class="ml-8 flex-col items-start">
+              <text class="font_9 text_26">张*宁</text>
+              <image
+                class="mt-2 image_9"
+                src="https://ide.code.fun/api/image?token=69e877e19a40b800117438b2&name=689986b7a4e453ff4efa1b1ca963e5b7.png"
+              />
+            </view>
+          </view>
+          <view class="flex-col items-start mt-17">
+            <text class="font_10">脚感非常舒适，回弹性确实不错。作为通勤鞋也非常百搭，蓝</text>
+            <text class="font_10">色的色相很正，高级感满满。</text>
+          </view>
+          <view class="flex-row mt-17">
+            <image
+              class="image_10"
+              src="https://ide.code.fun/api/image?token=69e877e19a40b800117438b2&name=7f3144ac9df6ad80c9f394b485669ff4.png"
+            />
+            <image
+              class="ml-8 image_10"
+              src="https://ide.code.fun/api/image?token=69e877e19a40b800117438b2&name=0d1b5b20fe11ac41d0609180804782ac.png"
+            />
+          </view>
+        </view>
+        <view class="mt-12 flex-row">
+          <view class="flex-col section_12 equal-division-item_3">
+            <view class="flex-col items-start self-stretch">
+              <text class="font_9 text_27">“包裹性极佳，透气不闷</text>
+              <text class="font_9">脚”</text>
+            </view>
+            <text class="self-start font_11 mt-19">李*华 · 42码 · 经典蓝</text>
+          </view>
+          <view class="ml-12 flex-col section_12 equal-division-item_3">
+            <view class="flex-col items-start self-stretch">
+              <text class="font_9 text_27">“物流很快，包装很有仪</text>
+              <text class="font_9">式感”</text>
+            </view>
+            <text class="self-start font_11 mt-19">王* · 41码 · 经典蓝</text>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view class="flex-col section_13">
+      <view class="flex-col">
+        <view class="flex-row items-center section_14">
+          <view class="flex-col justify-start items-center shrink-0 text-wrapper_10">
+            <text class="font_8 text_28">图文详情</text>
+          </view>
+          <text class="font_12 text_29">产品参数</text>
+          <text class="font_12 text_30">常见问题</text>
+        </view>
+        <image
+          class="image_4"
+          src="https://ide.code.fun/api/image?token=69e877e19a40b800117438b2&name=bed4edc82805f23a81e8925fcb0858b3.png"
+        />
+        <view class="flex-col group_3">
+          <text class="self-start font_13 text_31">设计灵感：现代建筑的结构美</text>
+          <view class="mt-20 flex-col items-start self-stretch">
+            <text class="font_14">我们从现代摩天大楼的悬吊结构中汲取灵感，将力学平衡</text>
+            <text class="font_14">与运动性能完美结合。每一条缝线都经过精确计算，旨在</text>
+            <text class="font_14">为您提供全天候的包裹支撑。</text>
+          </view>
+        </view>
+      </view>
+      <view class="flex-col mt-41">
+        <image
+          class="image_4"
+          src="https://ide.code.fun/api/image?token=69e877e19a40b800117438b2&name=d9a5c00f8bc2f6f3c6b5590feccb1813.png"
+        />
+        <view class="flex-col section_15">
+          <text class="self-center font_13 text_32">追求极致细节</text>
+          <view class="mt-12 flex-col items-center self-stretch">
+            <text class="font_15">每一个部件均来自全球顶级供应链，确保每一双鞋都</text>
+            <text class="font_15">符合企业级严苛标准。</text>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+  <view class="flex-row section_16 mt-63">
+    <view class="flex-row items-center shrink-0 self-start group_4">
+      <text class="font_16 text_35">店铺</text>
+      <text class="font_16 text_36 ml-15">客服</text>
+      <text class="font_16 text_37 ml-15">收藏</text>
+    </view>
+    <view class="ml-22 flex-row flex-1 self-center">
+      <view class="flex-col justify-start items-center text-wrapper_11">
+        <text class="font_3 text_33">加入购物车</text>
+      </view>
+      <view class="ml-8 flex-col justify-start items-center text-wrapper_12">
+        <text class="font_3 text_34">立即购买</text>
+      </view>
+    </view>
+  </view>
+</view>
